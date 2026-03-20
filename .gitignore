@@ -1,0 +1,9 @@
+.env
+bi_engine/
+__pycache__/
+*.pyc
+*.pyo
+data/db/
+memory/knowledge_store.json
+memory/faiss.index
+.DS_Store

@@ -1,0 +1,201 @@
+employee_id,department,level,status,annual_salary,tenure_years,performance_rating,hire_year
+1,Sales,Lead,On Leave,137960.09,6.4,3.6,2015
+2,Engineering,Junior,Active,76977.85,5.6,2.2,2022
+3,Marketing,Senior,Active,81783.38,3.7,4.2,2018
+4,Finance,Junior,Active,118975.31,5.9,5.0,2023
+5,Engineering,Junior,Resigned,123428.63,1.9,2.6,2016
+6,Sales,Junior,Active,120556.24,1.5,3.6,2018
+7,Finance,Lead,Active,77674.47,8.1,2.4,2018
+8,Operations,Junior,Active,31464.37,6.2,3.7,2019
+9,Operations,Senior,On Leave,139014.07,6.0,3.2,2022
+10,HR,Mid,Active,60721.86,7.4,3.8,2018
+11,Operations,Junior,Resigned,114868.64,1.9,3.7,2023
+12,HR,Senior,Resigned,42509.64,8.5,4.7,2015
+13,HR,Junior,Resigned,49862.46,2.3,4.5,2015
+14,HR,Senior,Active,100953.05,4.3,2.2,2023
+15,Sales,Lead,Active,30555.84,3.7,3.2,2023
+16,Sales,Senior,On Leave,71561.52,3.8,4.2,2015
+17,Marketing,Senior,Active,139529.94,2.9,3.7,2018
+18,HR,Junior,Active,73487.27,6.0,3.9,2016
+19,Finance,Junior,Active,145328.44,1.9,3.2,2022
+20,Engineering,Senior,Active,67192.43,4.3,3.3,2022
+21,Marketing,Mid,On Leave,52882.53,0.8,3.4,2022
+22,Marketing,Mid,Active,123063.31,4.8,3.6,2015
+23,Sales,Mid,On Leave,121842.75,1.5,3.0,2021
+24,Marketing,Lead,Active,62489.36,6.6,3.2,2021
+25,Operations,Lead,Active,134039.25,4.4,3.7,2017
+26,Marketing,Senior,Resigned,101405.88,3.7,3.7,2017
+27,Engineering,Lead,Active,126637.8,9.9,3.8,2018
+28,Operations,Junior,On Leave,54598.12,3.3,4.7,2021
+29,Sales,Senior,Active,54946.35,0.8,2.5,2018
+30,Finance,Lead,Active,137120.61,8.3,3.0,2016
+31,Marketing,Senior,Active,129678.54,3.8,4.3,2023
+32,Sales,Junior,Active,56341.26,9.8,4.3,2015
+33,Sales,Mid,Active,137346.27,8.1,3.3,2017
+34,Engineering,Mid,Active,94996.11,6.5,2.8,2020
+35,HR,Senior,On Leave,148128.26,5.5,2.5,2021
+36,Finance,Senior,On Leave,139715.86,1.6,3.7,2020
+37,Sales,Junior,Resigned,108170.45,8.4,2.6,2020
+38,Finance,Senior,Active,61979.81,7.5,2.8,2023
+39,Finance,Senior,Active,139729.43,4.5,3.1,2016
+40,Operations,Mid,Active,52124.51,1.4,4.3,2019
+41,Marketing,Lead,Active,72680.73,7.3,2.9,2017
+42,HR,Mid,On Leave,46200.15,5.1,2.8,2018
+43,Marketing,Senior,Active,36171.1,5.2,3.8,2016
+44,Engineering,Mid,Active,42791.79,1.2,4.2,2023
+45,Finance,Senior,Active,85161.78,1.2,2.2,2017
+46,HR,Mid,Active,42371.25,3.5,4.4,2015
+47,Finance,Junior,Active,112867.23,5.5,2.3,2022
+48,Marketing,Lead,Resigned,121084.3,7.4,3.9,2022
+49,Engineering,Mid,Active,107599.79,7.1,2.2,2021
+50,Engineering,Senior,Active,98153.43,9.2,2.1,2019
+51,Engineering,Senior,Active,80611.52,8.1,4.2,2018
+52,Marketing,Mid,Active,129469.86,0.9,3.8,2017
+53,Operations,Lead,Resigned,39234.38,7.1,3.0,2021
+54,Operations,Senior,Active,94608.18,6.8,4.2,2015
+55,Finance,Mid,Active,57955.14,0.7,4.6,2021
+56,Finance,Junior,Active,142688.12,8.1,5.0,2018
+57,Finance,Mid,Active,78231.71,5.1,3.9,2022
+58,Operations,Senior,Active,122192.81,4.5,3.3,2019
+59,Engineering,Mid,Active,43256.89,3.9,2.9,2018
+60,Sales,Mid,Resigned,35051.18,0.7,5.0,2023
+61,Engineering,Junior,Active,56190.47,9.5,4.4,2020
+62,HR,Lead,Active,138446.88,9.9,4.2,2018
+63,Marketing,Lead,Active,130539.09,2.7,4.5,2016
+64,Engineering,Mid,Active,52372.59,7.9,3.1,2019
+65,HR,Senior,Active,92191.24,6.2,3.6,2017
+66,Sales,Mid,On Leave,149560.29,9.0,3.4,2022
+67,Finance,Senior,Active,101152.79,6.0,2.3,2023
+68,Marketing,Senior,Active,87201.22,0.9,4.6,2023
+69,Engineering,Junior,Active,40438.41,4.4,3.1,2022
+70,Marketing,Junior,Active,93912.3,9.6,2.3,2019
+71,Finance,Junior,Active,89417.58,5.1,3.8,2017
+72,Sales,Lead,Active,133739.15,7.5,3.6,2022
+73,Operations,Junior,Active,134075.3,7.2,4.5,2023
+74,Finance,Mid,Active,104233.37,7.7,2.5,2023
+75,Marketing,Senior,Active,45464.38,3.7,4.2,2016
+76,Operations,Mid,On Leave,120796.3,3.0,2.6,2015
+77,Engineering,Junior,Active,106080.68,5.6,4.3,2020
+78,Marketing,Mid,Active,81868.89,8.5,3.2,2019
+79,Finance,Mid,Active,50850.42,7.8,4.8,2015
+80,Operations,Mid,Active,99860.46,3.8,3.9,2016
+81,Sales,Mid,Resigned,83515.0,6.7,3.8,2021
+82,Finance,Senior,Active,68833.23,5.1,4.3,2021
+83,Sales,Mid,On Leave,86224.73,9.5,2.3,2023
+84,Finance,Junior,Active,56492.35,1.3,4.0,2020
+85,Marketing,Senior,Active,144103.63,1.9,3.3,2019
+86,Finance,Senior,Active,77711.33,3.1,5.0,2015
+87,Sales,Lead,On Leave,57594.55,2.5,2.1,2023
+88,Operations,Mid,Active,86785.19,9.7,2.6,2015
+89,Finance,Junior,Active,131373.99,7.7,3.9,2019
+90,Operations,Mid,Active,52255.06,4.9,2.0,2021
+91,Engineering,Mid,Active,59704.79,5.8,2.7,2020
+92,HR,Junior,Resigned,100831.67,4.6,5.0,2015
+93,Finance,Mid,On Leave,77099.23,5.1,3.8,2023
+94,Engineering,Lead,On Leave,138938.24,7.4,4.2,2023
+95,Engineering,Lead,Active,98508.54,0.7,3.4,2018
+96,Engineering,Mid,Active,69175.36,5.4,2.3,2015
+97,Finance,Lead,Active,77630.79,1.8,3.7,2016
+98,Sales,Mid,Active,42548.14,6.5,4.1,2020
+99,Engineering,Mid,Active,36236.55,5.6,4.1,2022
+100,Sales,Lead,On Leave,124010.73,6.3,3.5,2018
+101,Operations,Mid,Active,124059.91,5.1,2.1,2016
+102,HR,Lead,Active,49145.36,8.8,2.7,2021
+103,HR,Lead,Resigned,51854.15,8.0,4.0,2017
+104,Operations,Mid,On Leave,116304.21,2.7,5.0,2023
+105,Marketing,Senior,Active,53945.09,7.0,2.2,2015
+106,Operations,Junior,On Leave,145293.67,4.5,4.5,2019
+107,Operations,Lead,Active,122126.87,5.3,3.6,2017
+108,Engineering,Lead,Active,117030.92,5.1,4.6,2016
+109,Operations,Mid,Active,149056.0,3.2,3.1,2017
+110,Finance,Mid,Resigned,117973.56,1.7,4.1,2021
+111,Sales,Lead,On Leave,146567.41,2.2,4.6,2023
+112,HR,Mid,Active,78602.5,6.1,3.7,2018
+113,Sales,Senior,On Leave,108254.79,3.5,3.2,2017
+114,Finance,Junior,Active,122816.78,1.7,4.9,2017
+115,HR,Mid,Active,83853.31,6.9,2.4,2019
+116,Operations,Lead,Active,143830.0,2.9,3.1,2023
+117,Marketing,Junior,Resigned,94021.43,7.9,4.1,2022
+118,Operations,Senior,On Leave,54700.95,1.6,2.8,2016
+119,Engineering,Senior,Resigned,142392.68,0.9,2.4,2020
+120,Finance,Junior,Active,67938.73,5.3,2.1,2018
+121,Finance,Mid,Active,30592.8,9.5,3.9,2023
+122,Marketing,Mid,Active,93869.4,1.7,2.4,2018
+123,Sales,Mid,Active,110811.89,9.7,2.3,2022
+124,Finance,Lead,On Leave,134177.07,2.2,4.1,2021
+125,Sales,Senior,Active,32101.92,2.8,4.5,2022
+126,Engineering,Lead,Active,141713.84,7.1,4.0,2017
+127,HR,Junior,Resigned,99262.23,3.8,2.5,2020
+128,Engineering,Junior,Active,149200.43,7.6,2.3,2023
+129,Marketing,Lead,Active,78496.84,3.6,4.0,2020
+130,Sales,Mid,Resigned,125737.64,4.6,4.5,2022
+131,HR,Mid,Active,69405.75,6.5,3.8,2019
+132,Marketing,Lead,Resigned,83843.23,2.8,3.1,2020
+133,Sales,Senior,Active,50213.33,6.6,4.3,2023
+134,Marketing,Junior,Active,144177.43,8.5,4.7,2023
+135,Operations,Junior,Active,93194.86,2.8,3.4,2021
+136,HR,Mid,Active,115858.91,5.5,4.5,2021
+137,Finance,Lead,Active,108563.17,4.1,2.6,2020
+138,Marketing,Mid,On Leave,88304.61,2.9,2.9,2017
+139,Sales,Lead,On Leave,115938.08,3.1,3.2,2023
+140,HR,Senior,Active,51772.6,5.5,4.1,2022
+141,Engineering,Mid,Resigned,60787.53,9.6,3.5,2021
+142,HR,Junior,Active,35209.5,6.5,4.9,2021
+143,HR,Mid,Resigned,136104.78,2.7,2.6,2022
+144,Sales,Junior,Resigned,138706.93,7.8,3.7,2019
+145,Operations,Mid,Active,132140.91,6.9,4.4,2017
+146,Operations,Mid,Active,80873.38,2.0,2.7,2016
+147,Engineering,Senior,Resigned,41485.75,0.7,3.9,2021
+148,Marketing,Mid,Active,76908.72,6.1,3.5,2016
+149,Marketing,Senior,Resigned,111100.95,4.7,3.3,2023
+150,Engineering,Senior,Active,128244.85,6.2,3.0,2021
+151,Finance,Mid,Active,40278.99,9.0,2.6,2022
+152,Engineering,Senior,On Leave,72599.56,1.2,3.6,2016
+153,Operations,Junior,Active,58045.45,5.6,4.6,2016
+154,Marketing,Mid,Active,68920.05,3.7,4.0,2021
+155,Operations,Mid,On Leave,96934.01,7.4,3.4,2022
+156,HR,Lead,Active,144915.03,2.2,4.1,2023
+157,Sales,Mid,On Leave,84044.51,7.7,3.0,2022
+158,Operations,Senior,On Leave,58157.05,4.3,2.5,2019
+159,Operations,Lead,Active,59238.81,6.9,2.3,2020
+160,Sales,Lead,Active,103018.37,5.3,2.5,2018
+161,Engineering,Senior,Active,71000.94,4.1,3.0,2023
+162,Engineering,Junior,Active,129034.33,3.2,4.8,2016
+163,HR,Senior,On Leave,89635.62,9.9,4.6,2015
+164,Sales,Mid,Active,105354.01,6.9,3.6,2020
+165,Marketing,Lead,Active,128248.2,3.6,2.1,2016
+166,Marketing,Mid,On Leave,147073.22,6.6,4.5,2023
+167,Finance,Mid,Active,140730.86,5.1,3.8,2020
+168,HR,Junior,Active,90307.93,4.3,2.4,2019
+169,Sales,Lead,Resigned,33097.43,1.8,4.9,2018
+170,Sales,Junior,Active,132173.84,0.5,2.1,2016
+171,Operations,Senior,Active,76375.3,5.9,2.6,2023
+172,Sales,Mid,Active,120510.43,6.4,2.9,2021
+173,Marketing,Junior,Active,38955.58,7.9,2.8,2021
+174,Operations,Junior,Active,105982.76,2.7,2.7,2018
+175,Finance,Lead,Active,93244.98,4.5,2.4,2018
+176,HR,Lead,Resigned,72508.35,5.5,3.4,2021
+177,Finance,Junior,On Leave,145658.67,2.9,2.4,2019
+178,HR,Mid,Resigned,121234.78,1.8,3.6,2015
+179,Finance,Junior,Active,58944.17,9.8,4.4,2018
+180,Engineering,Senior,Active,95755.14,4.8,4.5,2021
+181,Finance,Mid,On Leave,48005.84,3.6,4.2,2022
+182,Marketing,Junior,Resigned,77337.15,4.9,4.4,2015
+183,Engineering,Lead,Active,109043.06,9.5,4.4,2015
+184,Sales,Mid,Active,60367.01,7.9,4.5,2021
+185,Sales,Lead,Active,84014.93,2.7,4.7,2021
+186,Finance,Senior,Resigned,118492.05,5.4,4.0,2022
+187,Engineering,Senior,Active,109084.26,8.1,2.3,2015
+188,Finance,Lead,Resigned,76511.43,4.9,5.0,2018
+189,Marketing,Senior,Active,52223.47,2.2,2.3,2020
+190,Sales,Mid,Active,137868.1,7.9,2.7,2023
+191,Sales,Senior,Active,31251.32,2.9,2.8,2023
+192,Engineering,Junior,Active,87390.64,9.0,3.0,2018
+193,Operations,Senior,Active,102225.79,6.0,4.2,2016
+194,Marketing,Mid,Active,141370.04,2.6,3.1,2023
+195,Sales,Mid,Active,58883.13,1.7,2.6,2015
+196,Finance,Senior,Active,127913.63,8.7,4.5,2023
+197,Sales,Junior,Resigned,56527.6,9.8,4.2,2021
+198,Operations,Lead,Active,68407.18,7.7,2.8,2016
+199,Sales,Junior,Resigned,117117.59,8.3,2.6,2017
+200,Operations,Junior,On Leave,95068.46,6.1,3.5,2020
